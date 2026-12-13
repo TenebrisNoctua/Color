@@ -9,7 +9,7 @@
 #include <cstring>
 #include <new>
 
-namespace Luwow::Colors {
+namespace Noctua::Colors {
     static constexpr const char* LockedMessage = "The metatable is locked";
 
     // Color
@@ -202,7 +202,7 @@ namespace Luwow::Colors {
 
         // Keeps the table in the registry, Luau doesn't keep tagged metatables alive by itself,
         // so it would be collected once no value of the type is left
-        luaL_newmetatable(L, "Luwow.Color");
+        luaL_newmetatable(L, "Noctua.Color");
         lua_pushcfunction(L, color_index, "Color.__index");
         lua_setfield(L, -2, "__index");
         lua_pushcfunction(L, color_namecall, "Color.__namecall");

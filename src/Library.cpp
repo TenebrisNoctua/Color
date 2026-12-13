@@ -2,7 +2,7 @@
 #include "ColorCore.h"
 #include "lualib.h"
 
-namespace Luwow::Colors {
+namespace Noctua::Colors {
     ILuauModule* Library::initialize(ILuauHost* host) {
         registerColor(host->getMainState());
         return new Library();
@@ -64,7 +64,7 @@ namespace Luwow::Colors {
     }
 
     const char* Library::getModuleAlias() const {
-        return "Luwow";
+        return "Noctua";
     }
 
     static LuauExport exports[] = {
@@ -79,6 +79,6 @@ namespace Luwow::Colors {
     const LuauExport* Library::getExports() const {
         return exports;
     }
-} // namespace Luwow::Colors
+} // namespace Noctua::Colors
 
-LUWOW_REGISTER_MODULE(Luwow::Colors::Library)
+LUWOW_REGISTER_MODULE(Noctua::Colors::Library)

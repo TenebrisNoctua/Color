@@ -12,7 +12,7 @@ struct lua_State;
     Every Color shares one metatable, registered once per Luau state, so creating
     one is a single allocation.
 */
-namespace Luwow::Colors {
+namespace Noctua::Colors {
     // Userdata tag reserved for Color, below Luau's limit of 128
     inline constexpr int ColorTag = 122;
 

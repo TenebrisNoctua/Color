@@ -15,7 +15,7 @@ The implementation lives in `ColorCore`, a small static library other libraries 
 ## Library Documentation
 
 ```luau
-local Color = require("@Luwow/color")
+local Color = require("@Noctua/color")
 ```
 
 ### `Color.new(r: number?, g: number?, b: number?, a: number?) -> Color`
@@ -55,12 +55,12 @@ The hue, saturation and value, or lowercase hex digits: `"ff8000"`, or `"ff80008
 ```cpp
 #include "ColorCore.h"
 
-using Luwow::Colors::Color;
+using Noctua::Colors::Color;
 
-Luwow::Colors::registerColor(L);                        // once, in the module's initialize
-Luwow::Colors::pushColor(L, Color::fromHex(0xFF8000));
+Noctua::Colors::registerColor(L);                        // once, in the module's initialize
+Noctua::Colors::pushColor(L, Color::fromHex(0xFF8000));
 
-Color color = Luwow::Colors::checkColor(L, 1);          // raises for anything else
+Color color = Noctua::Colors::checkColor(L, 1);          // raises for anything else
 uint32_t rgb = color.toHex();                           // 0xRRGGBB
 uint32_t alpha = color.alphaByte();                     // 0 to 255
 ```
